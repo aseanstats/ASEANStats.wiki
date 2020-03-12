@@ -1,0 +1,1 @@
+ASEAN Statistics Division (ASEANstats) is one of the divisions under the ASEAN Economic Community Department of the ASEAN Secretariat in charge of providing statistical services to the ASEAN Secretariat, ASEAN bodies and ASEAN stakeholders. ASEANstats is also the technical arm of the ASEAN Community of Statistical System (ACSS).
